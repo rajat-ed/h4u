@@ -402,15 +402,15 @@ ol.l.cards>li::before{content:counter(c);position:absolute;left:10px;top:9px;wid
 .cprog.sm{margin:10px 0 0}
 .btn.lg{min-height:50px;padding:.6em 1.5em;font-size:1.05rem}
 .home h2{margin-top:0}
-.chero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:center;background:linear-gradient(135deg,var(--pri-soft),var(--surf));border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,40px);margin-bottom:30px}
-.chero h1{margin-bottom:.3em}
+.chero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;background:linear-gradient(135deg,var(--pri-soft),var(--surf));border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2.4vw,26px) clamp(16px,3vw,30px);margin-bottom:22px}
+.chero h1{margin:0 0 .2em}.chero .lead{margin:0;max-width:62ch}.chero .cprog{margin:10px 0 12px}.chero .btn.lg{min-height:44px;padding:.5em 1.3em;font-size:1rem}
 .cstats{list-style:none;display:flex;flex-wrap:wrap;gap:6px 22px;padding:0;margin:14px 0 4px;color:var(--mut);font-size:.95rem}.cstats b{font-size:1.3rem;color:var(--ink);margin-right:.2em}
 .resume-t{display:block;margin-top:8px;color:var(--mut);font-size:.9rem}
-.chero-art{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chero-art{display:grid;grid-template-columns:repeat(2,96px);gap:8px}
 .chero-art span,.mthumb,.mhead-art{background:#fff;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;overflow:hidden}
-.chero-art span{aspect-ratio:1;padding:10px}
+.chero-art span{aspect-ratio:1;padding:6px}
 .chero-art img,.mthumb img,.mhead-art img{max-width:100%!important;max-height:100%;object-fit:contain;cursor:default}
-@media(max-width:760px){.chero{grid-template-columns:1fr}.chero-art{grid-template-columns:repeat(4,1fr);order:-1}.chero-art span{padding:6px}}
+@media(max-width:760px){.chero{grid-template-columns:1fr;gap:12px}.chero-art{grid-template-columns:repeat(4,56px);order:-1}.chero-art span{padding:4px}}
 .cgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}
 @media(max-width:1150px){.cgrid{grid-template-columns:1fr}}
 .mlist{list-style:none;padding:0;margin:0;display:grid;gap:14px}
@@ -539,6 +539,9 @@ details.why li.picked{font-weight:500}
 .msum{font-size:.93rem;padding:8px 12px;border-left:4px solid var(--bad);background:var(--bad-soft);border-radius:0 10px 10px 0}
 @media(max-width:760px){.lsum-g{grid-template-columns:1fr}.boxes{grid-template-columns:repeat(5,minmax(0,1fr))}.boxes small{display:none}.fc-act{grid-template-columns:repeat(2,1fr)}}
 @media print{.mk,.rtabs,.mockbar{display:none!important}}
+
+.chero-go{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}.chero-go .resume-t{margin:0}
+@media(max-width:760px){.chero h1{font-size:1.6rem}.chero .lead{font-size:.95rem;line-height:1.5}.chero .cprog{margin:8px 0 10px}}
 </style>
 <script>
 /* =====================================================================
@@ -5295,7 +5298,7 @@ const App = {
         <h1 id="ch1">Grade 8 Health</h1>
         <p class="lead">Five units on how the body works, community health, nutrition, disease and safety, and growing up, based on the CDC Nepal curriculum. Use it alongside your Health lessons for study, practice and revision.</p>
         <div class="cprog">${this.bar(all.length ? done / all.length : 0, 'Your progress')}<span>${done} of ${all.length} items completed</span></div>
-        ${next ? `<a class="btn pri lg" href="#${next.id}">${last ? 'Resume' : 'Start with Unit 1'}<span class="vh">: ${H.esc(next.title)}</span></a>${last ? `<span class="resume-t">${H.esc(next.title)}</span>` : ''}` : ''}
+        ${next ? `<div class="chero-go"><a class="btn pri lg" href="#${next.id}">${last ? 'Resume' : 'Start with Unit 1'}<span class="vh">: ${H.esc(next.title)}</span></a>${last ? `<span class="resume-t">${H.esc(next.title)}</span>` : ''}</div>` : ''}
       </div><div class="chero-art" aria-hidden="true">${['os-nervous', 'os-heart-int', 'hand-washing', 'salad'].map(k => `<span>${H.figImg(k, 200).replace(' data-lb tabindex="0"', '').replace(/alt="[^"]*"/, 'alt=""')}</span>`).join('')}</div></section>
       <div class="cgrid"><section aria-labelledby="mh"><h2 id="mh">Units</h2><ol class="mlist">${CURRICULUM.map(cu => this.modCard(cu)).join('')}</ol></section>
       <aside class="cside" aria-label="Study tools and help">
