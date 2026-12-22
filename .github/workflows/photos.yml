@@ -1,0 +1,38 @@
+# Downloads openly licensed photos for the site into photos/web/ and commits them.
+# Runs when tools/photos.json changes, or by hand from the Actions tab ("Run workflow").
+name: Fetch photos
+on:
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: 'Fetch every photo again (yes or no)'
+        required: false
+        default: 'no'
+  push:
+    paths:
+      - 'tools/photos.json'
+      - 'tools/fetch_photos.py'
+      - '.github/workflows/photos.yml'
+permissions:
+  contents: write
+concurrency:
+  group: fetch-photos
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - name: Fetch photos
+        run: python tools/fetch_photos.py ${{ github.event.inputs.refresh == 'yes' && '--refresh' || '' }}
+      - name: Commit the photos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add photos/web photos/sm/web
+          if git diff --cached --quiet; then echo "No new photos."; else git commit -m "Fetch openly licensed photos" && git push; fi
