@@ -1,0 +1,1051 @@
+{
+ "about": "Photos for HPCA4U. The GitHub Action tools/fetch_photos.py reads this list, finds each photo on Wikimedia Commons (or The Met), keeps only openly licensed files and saves them in photos/web/. Edit \"pin\" to choose an exact file; add a file name to \"avoid\" to reject one.",
+ "photos": [
+  {
+   "key": "rm-attention",
+   "label": "Attention",
+   "alt": "A marine in dress uniform stands at attention: heels together, body straight, arms by the sides, eyes to the front",
+   "fb": "il-pe-drill",
+   "pin": [
+    "A U.S. Marine with the Marine Corps Silent Drill Platoon stands at attention during the Sunset Parade June 5, 2012, at the Marine Corps War Memorial in Arlington, Va 120605-M-MI461-360.jpg"
+   ],
+   "q": [
+    "Soldier standing at attention",
+    "Attention position military drill"
+   ],
+   "words": [
+    "attention"
+   ]
+  },
+  {
+   "key": "rm-parade-rest",
+   "label": "Stand at ease (parade rest)",
+   "alt": "Soldiers in a line stand at ease with feet apart and hands behind their backs",
+   "fb": "il-pe-drill",
+   "pin": [
+    "Flickr - The U.S. Army - Parade Rest.jpg"
+   ],
+   "q": [
+    "parade rest soldiers"
+   ],
+   "words": [
+    "parade rest",
+    "at ease"
+   ]
+  },
+  {
+   "key": "rm-parade-rest2",
+   "label": "Stand at ease in a squad",
+   "alt": "A squad stands at ease in rows, feet apart and hands behind the back",
+   "fb": "il-pe-drill",
+   "pin": [
+    "Parade Rest (14712101932).jpg"
+   ],
+   "q": [
+    "parade rest formation"
+   ],
+   "words": [
+    "parade rest"
+   ]
+  },
+  {
+   "key": "rm-march-quick",
+   "label": "March past in quick time",
+   "alt": "A squad marches past in step, arms swinging together",
+   "fb": "il-pe-drill",
+   "pin": [
+    "March Past in Quick Time.jpg"
+   ],
+   "q": [
+    "march past quick time",
+    "soldiers marching in step"
+   ],
+   "words": [
+    "march"
+   ]
+  },
+  {
+   "key": "rm-nepal-march",
+   "label": "Nepal Army march past",
+   "alt": "Soldiers of the Nepal Army march past in step at the opening of the 9th National Games of Nepal",
+   "fb": "il-pe-drill",
+   "pin": [
+    "Nepal Army March-Pass in 9th National Game of Nepal.jpg"
+   ],
+   "q": [
+    "Nepal Army march past",
+    "Nepal Army parade"
+   ],
+   "words": [
+    "nepal",
+    "march"
+   ]
+  },
+  {
+   "key": "rm-kalibahadur",
+   "label": "Regiment marching past",
+   "alt": "A Nepal Army regiment marches past in straight lines during a parade",
+   "fb": "il-pe-drill",
+   "pin": [
+    "Kali-Bahadur-Regiment-Marshing-Past.jpg"
+   ],
+   "q": [
+    "Nepal Army regiment parade"
+   ],
+   "words": [
+    "nepal",
+    "march",
+    "parade"
+   ]
+  },
+  {
+   "key": "rm-relay",
+   "label": "Passing the baton",
+   "alt": "One relay runner hands the baton to the next, who is already running",
+   "fb": "il-pe-runner",
+   "pin": [
+    "Relay race baton pass.jpg"
+   ],
+   "q": [
+    "relay race baton exchange"
+   ],
+   "words": [
+    "relay",
+    "baton"
+   ]
+  },
+  {
+   "key": "rm-relay-india",
+   "label": "4 × 400 m baton exchange",
+   "alt": "In a women’s 4 × 400 m relay, one runner reaches back to take the baton from her team-mate",
+   "fb": "il-pe-runner",
+   "pin": [
+    "Women's 4x400m Relay Povamma Getting The Baton From Debashree Mazumdar Of India.jpg"
+   ],
+   "q": [
+    "4x400 relay baton"
+   ],
+   "words": [
+    "relay",
+    "baton"
+   ]
+  },
+  {
+   "key": "rm-longjump",
+   "label": "Long jump",
+   "alt": "A long jumper in flight over the sand pit, legs swinging forward for the landing",
+   "fb": "il-pe-runner",
+   "pin": [
+    "Jessica Ennis - long jump - 4.jpg"
+   ],
+   "q": [
+    "long jump athlete flight"
+   ],
+   "words": [
+    "long jump"
+   ]
+  },
+  {
+   "key": "rm-paraglide",
+   "label": "Paragliding in Pokhara",
+   "alt": "A paraglider flies over the hills near Pokhara",
+   "fb": "il-adv-paragliding",
+   "pin": [
+    "Paragliding in Pokhara - Nirmal Dulal.jpg"
+   ],
+   "q": [
+    "Paragliding Pokhara"
+   ],
+   "words": [
+    "paraglid",
+    "pokhara"
+   ]
+  },
+  {
+   "key": "rm-rafting",
+   "label": "Rafting on the Bhote Koshi",
+   "alt": "A raft of paddlers in helmets and life jackets rides the white water of the Bhote Koshi",
+   "fb": "il-adv-bungee",
+   "pin": [
+    "Rafting at Bhotekoshi River (6).JPG"
+   ],
+   "q": [
+    "Rafting Bhote Koshi",
+    "white water rafting Nepal"
+   ],
+   "words": [
+    "raft"
+   ]
+  },
+  {
+   "key": "rm-vb-block",
+   "label": "Spike against a block",
+   "alt": "A volleyball player spikes the ball over the net as three opponents jump with arms raised to block",
+   "fb": "il-pe-volleyball",
+   "pin": [
+    "Volleyball kill shot three blockers.jpg"
+   ],
+   "q": [
+    "volleyball spike block"
+   ],
+   "words": [
+    "volleyball",
+    "spike",
+    "block"
+   ]
+  },
+  {
+   "key": "rm-vb-game",
+   "label": "A volleyball game",
+   "alt": "Players on both sides of the net during a volleyball rally",
+   "fb": "il-pe-volleyball",
+   "pin": [
+    "Volleyball game.jpg"
+   ],
+   "q": [
+    "volleyball match"
+   ],
+   "words": [
+    "volleyball"
+   ]
+  },
+  {
+   "key": "rm-dasarath",
+   "label": "Dasarath Rangasala, Kathmandu",
+   "alt": "The Dasarath Rangasala football stadium in Kathmandu",
+   "fb": "il-pe-football",
+   "pin": [
+    "Dasarath Rangasala Stadium.jpg"
+   ],
+   "q": [
+    "Dasarath Rangasala stadium"
+   ],
+   "words": [
+    "dasarath"
+   ]
+  },
+  {
+   "key": "rm-jumpshot",
+   "label": "Jump shot",
+   "alt": "A basketball player rises in a jump shot, the ball held high above the head",
+   "fb": "il-pe-basketball",
+   "pin": [
+    "Kevin Durant jumpshot.jpg"
+   ],
+   "q": [
+    "basketball jump shot"
+   ],
+   "words": [
+    "jump shot",
+    "jumpshot"
+   ]
+  },
+  {
+   "key": "rm-layup",
+   "label": "Lay-up",
+   "alt": "A basketball player jumps towards the basket to lay the ball in with one hand",
+   "fb": "il-pe-basketball",
+   "pin": [
+    "Calvin Haynes layup in 2010.jpg"
+   ],
+   "q": [
+    "basketball layup"
+   ],
+   "words": [
+    "layup",
+    "lay-up"
+   ]
+  },
+  {
+   "key": "rm-tu-cricket",
+   "label": "TU Cricket Ground, Kirtipur",
+   "alt": "The Tribhuvan University International Cricket Ground in Kirtipur, Nepal’s main cricket ground",
+   "fb": "il-pe-cricket",
+   "pin": [
+    "TU Cricket Stadium in 2025.jpg"
+   ],
+   "q": [
+    "TU Cricket Ground Kirtipur"
+   ],
+   "words": [
+    "cricket",
+    "kirtipur",
+    "tu "
+   ]
+  },
+  {
+   "key": "rm-nepal-kenya",
+   "label": "Nepal against Kenya",
+   "alt": "An ICC World Cricket League match between Nepal and Kenya at the TU ground in Kathmandu",
+   "fb": "il-pe-cricket",
+   "pin": [
+    "Icc Wcl Championship Nepal Vs Kenya Tu Ground Kathmandu @ Nepal 5.jpg"
+   ],
+   "q": [
+    "Nepal cricket match"
+   ],
+   "words": [
+    "nepal",
+    "cricket"
+   ]
+  },
+  {
+   "key": "rm-kabaddi",
+   "label": "Kabaddi at the Asian Games",
+   "alt": "A raider reaches towards a line of crouching defenders in a kabaddi match at the 2006 Asian Games",
+   "fb": "il-pe-kabaddi",
+   "pin": [
+    "A Kabaddi match at 2006 Asian Games.jpg"
+   ],
+   "q": [
+    "Kabaddi match",
+    "Kabaddi Asian Games"
+   ],
+   "words": [
+    "kabaddi"
+   ]
+  },
+  {
+   "key": "rm-khokho",
+   "label": "Kho kho at a school",
+   "alt": "Students play kho kho on a school ground: chasers sit in a line while the active chaser runs",
+   "fb": "il-pe-khokho",
+   "pin": [
+    "Kho Kho game at a Government school in Haryana, India.jpg"
+   ],
+   "q": [
+    "Kho kho game",
+    "Kho-kho match"
+   ],
+   "words": [
+    "kho"
+   ]
+  },
+  {
+   "key": "rm-halasana",
+   "label": "Halasana",
+   "alt": "A person in halasana: lying on the back with the legs swung over the head and the toes on the floor",
+   "fb": "il-yoga-meditation",
+   "pin": [
+    "Halasana.jpg"
+   ],
+   "q": [
+    "Halasana",
+    "Plough pose yoga"
+   ],
+   "words": [
+    "halasana",
+    "plough",
+    "plow"
+   ]
+  },
+  {
+   "key": "rm-met-maitreya",
+   "label": "Maitreya, Nepal, 11th century",
+   "alt": "A gilded copper statue of the bodhisattva Maitreya from Nepal, standing gracefully with one hip pushed out",
+   "fb": "os-manuscript-maitreya",
+   "met": 38328,
+   "by": "Nepal, 11th century"
+  },
+  {
+   "key": "rm-met-bhagavata",
+   "label": "Bhagavata Purana page, Nepal, about 1775",
+   "alt": "A painted manuscript page from the Kathmandu Valley showing scenes from the life of Krishna in bright red, blue and gold",
+   "fb": "os-manuscript-maitreya",
+   "met": 37981,
+   "by": "Kathmandu Valley, about 1775"
+  },
+  {
+   "key": "rm-met-acala",
+   "label": "Paubha of Acala, 1322",
+   "alt": "A paubha painted on cloth in 1322 in the Kathmandu Valley: the blue protector Acala in a fierce pose, framed by rows of small figures",
+   "fb": "os-manuscript-maitreya",
+   "met": 38011,
+   "by": "Kathmandu Valley, 1322"
+  },
+  {
+   "key": "rm-met-mandala",
+   "label": "Mandala paubha, Nepal, about 1100",
+   "alt": "A Nepali mandala painting on cloth: circles and squares around a central deity, in red, blue and gold",
+   "fb": "os-manuscript-maitreya",
+   "met": 38021,
+   "by": "Nepal, about 1100"
+  },
+  {
+   "key": "rm-met-thangka",
+   "label": "Thangka with the Buddha",
+   "alt": "A Tibetan thangka scroll painting of the seated Buddha, mounted on silk",
+   "fb": "os-manuscript-maitreya",
+   "met": 37822,
+   "by": "Tibet, 19th century"
+  },
+  {
+   "key": "rm-rajman-pheasant",
+   "label": "Raj Man Singh Chitrakar, Pheasant",
+   "alt": "A watercolour of a pheasant by the Nepali painter Raj Man Singh Chitrakar, about 1856",
+   "fb": "il-art-easel",
+   "pin": [
+    "Pheasant by raj man singh chitrakar c1856.jpg"
+   ],
+   "by": "Raj Man Singh Chitrakar, about 1856",
+   "q": [
+    "Raj Man Singh Chitrakar"
+   ],
+   "words": [
+    "raj man",
+    "chitrakar"
+   ]
+  },
+  {
+   "key": "rm-rajman-bhaktapur",
+   "label": "Raj Man Singh Chitrakar, Bhaktapur",
+   "alt": "A detailed watercolour of temples in Bhaktapur by Raj Man Singh Chitrakar",
+   "fb": "il-art-easel",
+   "pin": [
+    "Raj Man Singh Chitrakar Bhaktapur 1.jpg"
+   ],
+   "by": "Raj Man Singh Chitrakar",
+   "q": [
+    "Raj Man Singh Chitrakar Bhaktapur"
+   ],
+   "words": [
+    "raj man",
+    "chitrakar"
+   ]
+  },
+  {
+   "key": "rm-mithila",
+   "label": "Mithila (Madhubani) painting",
+   "alt": "A Mithila painting with bold outlines, patterned borders and bright flat colours",
+   "fb": "il-art-palette",
+   "pin": [
+    "Colorful Madhubani painting.jpg"
+   ],
+   "q": [
+    "Mithila painting",
+    "Madhubani painting"
+   ],
+   "words": [
+    "mithila",
+    "madhubani"
+   ]
+  },
+  {
+   "key": "rm-met-durer-lute",
+   "label": "Dürer, The Draughtsman of the Lute",
+   "alt": "A woodcut of two men using a string and frame to draw a lute in correct proportion and perspective",
+   "fb": "il-art-easel",
+   "met": 387741,
+   "by": "Albrecht Dürer, 1525"
+  },
+  {
+   "key": "rm-met-durer-horsemen",
+   "label": "Dürer, The Four Horsemen (woodcut)",
+   "alt": "A black and white woodcut of four horsemen charging across the sky, made entirely of carved lines",
+   "fb": "il-art-woodcut",
+   "met": 336215,
+   "by": "Albrecht Dürer, 1498"
+  },
+  {
+   "key": "rm-bkt-pots",
+   "label": "Potters’ Square, Bhaktapur",
+   "alt": "Rows of clay pots drying in the sun in Potters’ Square, Bhaktapur, with workers beside them",
+   "fb": "il-art-pots",
+   "pin": [
+    "Workers and Clay Pots - Potters' Square - Bhaktapur - Nepal (13508428844).jpg"
+   ],
+   "q": [
+    "Potters Square Bhaktapur"
+   ],
+   "words": [
+    "bhaktapur",
+    "pot"
+   ]
+  },
+  {
+   "key": "rm-bkt-square",
+   "label": "Pottery Square, Bhaktapur",
+   "alt": "Hundreds of freshly made clay pots laid out on the ground in Bhaktapur’s Pottery Square",
+   "fb": "il-art-pots",
+   "pin": [
+    "Pottery square, Bhaktapur.JPG"
+   ],
+   "q": [
+    "Pottery Square Bhaktapur"
+   ],
+   "words": [
+    "bhaktapur",
+    "pot"
+   ]
+  },
+  {
+   "key": "rm-bkt-woman",
+   "label": "Clay utensils, Bhaktapur",
+   "alt": "A woman beside stacks of clay utensils in Potters’ Square, Bhaktapur",
+   "fb": "il-art-pots",
+   "pin": [
+    "Woman and Clay Utensils - Potters' Square - Bhaktapur - Nepal (13509004584).jpg"
+   ],
+   "q": [
+    "Bhaktapur clay pots woman"
+   ],
+   "words": [
+    "bhaktapur",
+    "pot",
+    "clay"
+   ]
+  },
+  {
+   "key": "rm-madal",
+   "label": "Madal",
+   "alt": "A Nepali madal: a barrel-shaped drum with a skin at each end, tightened by leather straps",
+   "fb": "il-mu-madal",
+   "pin": [
+    "Madal nepal krish.jpg"
+   ],
+   "q": [
+    "Madal drum Nepal"
+   ],
+   "words": [
+    "madal"
+   ]
+  },
+  {
+   "key": "rm-madal-player",
+   "label": "Playing the madal",
+   "alt": "A Nepali woman plays the madal across her lap with both hands",
+   "fb": "il-mu-madal",
+   "pin": [
+    "Nepali woman playing maadal.jpg"
+   ],
+   "q": [
+    "playing madal"
+   ],
+   "words": [
+    "madal"
+   ]
+  },
+  {
+   "key": "rm-sarangi",
+   "label": "Nepali sarangi",
+   "alt": "A Nepali sarangi carved from one piece of wood, with its bow",
+   "fb": "il-mu-sarangi",
+   "pin": [
+    "Nepali sarangi.jpg"
+   ],
+   "q": [
+    "Nepali sarangi"
+   ],
+   "words": [
+    "sarangi"
+   ]
+  },
+  {
+   "key": "rm-sarangi-players",
+   "label": "Playing the sarangi",
+   "alt": "Two musicians play the sarangi together, one of them a Gandharva musician",
+   "fb": "il-mu-sarangi",
+   "pin": [
+    "Minu Waiba Playing Sarangi with Santa Bahadur Gandharva.jpg"
+   ],
+   "q": [
+    "Gandharva sarangi player"
+   ],
+   "words": [
+    "sarangi",
+    "gandharva"
+   ]
+  },
+  {
+   "key": "rm-bansuri",
+   "label": "Bansuri",
+   "alt": "A bamboo bansuri flute with its row of finger holes",
+   "fb": "il-mu-bansuri",
+   "pin": [
+    "Bamsuri बाँसुरी (Nepali for Bansuri flute).jpg"
+   ],
+   "q": [
+    "Bansuri flute"
+   ],
+   "words": [
+    "bansuri",
+    "flute"
+   ]
+  },
+  {
+   "key": "rm-damphu",
+   "label": "Damphu",
+   "alt": "A round damphu frame drum of the Tamang community",
+   "fb": "il-mu-dhol",
+   "pin": [
+    "Damfu nepal.jpg"
+   ],
+   "q": [
+    "Damphu drum Tamang"
+   ],
+   "words": [
+    "damphu",
+    "damfu"
+   ]
+  },
+  {
+   "key": "rm-harmonium",
+   "label": "Harmonium",
+   "alt": "A hand-pumped harmonium with a keyboard and bellows",
+   "fb": "il-mu-harmonium",
+   "pin": [
+    "Harmonium.jpg"
+   ],
+   "q": [
+    "Harmonium instrument"
+   ],
+   "words": [
+    "harmonium"
+   ]
+  },
+  {
+   "key": "rm-met-damaha",
+   "label": "Damaha (kettle drum)",
+   "alt": "A large Nepali damaha kettle drum of copper with a hide head",
+   "fb": "il-mu-dhol",
+   "met": 503276,
+   "by": "Nepal, 19th century"
+  },
+  {
+   "key": "rm-met-dholaki",
+   "label": "Dholaki",
+   "alt": "A Nepali dholaki: a small two-headed wooden drum laced with cord",
+   "fb": "il-mu-dhol",
+   "met": 503278,
+   "by": "Nepal, 19th century"
+  },
+  {
+   "key": "rm-met-jhyali",
+   "label": "Jhyali (cymbals)",
+   "alt": "A pair of brass jhyali cymbals from Nepal",
+   "fb": "il-mu-madal",
+   "met": 503279,
+   "by": "Nepal, 19th century"
+  },
+  {
+   "key": "rm-met-sgra",
+   "label": "Damyan lute (sgra-snyan)",
+   "alt": "A long-necked Himalayan lute carved from wood, with a skin-covered body",
+   "fb": "il-mu-sarangi",
+   "met": 505592,
+   "by": "Nepal, 19th century"
+  },
+  {
+   "key": "rm-met-sarangi",
+   "label": "Classical sarangi",
+   "alt": "A classical Indian sarangi with many sympathetic strings and a wide skin-covered belly",
+   "fb": "il-mu-sarangi",
+   "met": 503204,
+   "by": "India, about 1900"
+  },
+  {
+   "key": "rm-sorathi",
+   "label": "Sorathi dance",
+   "alt": "Magar dancers perform the sorathi in traditional dress",
+   "fb": "il-da-folk",
+   "pin": [
+    "Magar sorathi dance.jpg"
+   ],
+   "q": [
+    "Sorathi dance Magar"
+   ],
+   "words": [
+    "sorathi"
+   ]
+  },
+  {
+   "key": "rm-selo",
+   "label": "Tamang selo dance",
+   "alt": "A Tamang woman in traditional dress dances to a Tamang selo song",
+   "fb": "il-da-folk",
+   "pin": [
+    "Tamang woman dancing on their traditional song, Tamang selo.png"
+   ],
+   "q": [
+    "Tamang selo dance"
+   ],
+   "words": [
+    "selo",
+    "tamang"
+   ]
+  },
+  {
+   "key": "rm-maruni",
+   "label": "Maruni dance",
+   "alt": "Maruni dancers in bright costumes and jewellery perform at a festival",
+   "fb": "il-da-folk",
+   "pin": [
+    "Maruni Dance Sikkim.jpg"
+   ],
+   "q": [
+    "Maruni dance"
+   ],
+   "words": [
+    "maruni"
+   ]
+  },
+  {
+   "key": "rm-nepal-dance",
+   "label": "Traditional Nepali dance",
+   "alt": "Dancers in traditional Nepali costume perform a folk dance",
+   "fb": "il-da-folk",
+   "pin": [
+    "Traditional dance from Nepal.jpg"
+   ],
+   "q": [
+    "Nepali traditional dance"
+   ],
+   "words": [
+    "dance",
+    "nepal"
+   ]
+  },
+  {
+   "key": "yp-makarasana",
+   "label": "Makarasana (crocodile pose)",
+   "alt": "A person lies on the stomach on a mat, chin resting on the crossed arms, feet apart",
+   "fb": null,
+   "cats": [
+    "Makarasana"
+   ],
+   "q": [
+    "Makarasana crocodile pose yoga"
+   ],
+   "words": [
+    "makarasana",
+    "crocodile"
+   ]
+  },
+  {
+   "key": "yp-bhramari",
+   "label": "Bhramari pranayama",
+   "alt": "A person sits upright with the eyes closed and the index fingers closing the ears, humming while breathing out",
+   "fb": null,
+   "cats": [
+    "Bhramari pranayama"
+   ],
+   "q": [
+    "Bhramari pranayama",
+    "bee breath pranayama"
+   ],
+   "words": [
+    "bhramari"
+   ]
+  },
+  {
+   "key": "yp-pranayama",
+   "label": "Pranayama",
+   "alt": "A person sits cross-legged with a straight back, practising slow breathing",
+   "fb": "os-meditation",
+   "cats": [
+    "Pranayama"
+   ],
+   "q": [
+    "Pranayama breathing yoga",
+    "Anulom vilom pranayama"
+   ],
+   "words": [
+    "pranayama",
+    "breath"
+   ]
+  },
+  {
+   "key": "yp-setubandhasana",
+   "label": "Setubandhasana (bridge pose)",
+   "alt": "A person lies on the back with knees bent and lifts the hips to make a bridge",
+   "fb": null,
+   "cats": [
+    "Setu Bandha Sarvangasana"
+   ],
+   "q": [
+    "Setu Bandha Sarvangasana",
+    "bridge pose yoga"
+   ],
+   "words": [
+    "setu",
+    "bridge"
+   ]
+  },
+  {
+   "key": "yp-iday-nepal",
+   "label": "International Day of Yoga in Nepal",
+   "alt": "Many people practise yoga together on mats outdoors on the International Day of Yoga",
+   "fb": null,
+   "cats": [
+    "International Day of Yoga in Nepal"
+   ],
+   "q": [
+    "International Yoga Day Nepal",
+    "International Day of Yoga Kathmandu"
+   ],
+   "words": [
+    "yoga",
+    "nepal",
+    "kathmandu"
+   ]
+  },
+  {
+   "key": "dr-school-drill",
+   "label": "A school squad in formation",
+   "alt": "Students in uniform stand in straight rows and columns during school drill",
+   "fb": "rm-parade-rest2",
+   "q": [
+    "school students parade Nepal",
+    "school drill students march past",
+    "students parade uniform"
+   ],
+   "words": [
+    "school",
+    "student",
+    "parade",
+    "drill"
+   ]
+  },
+  {
+   "key": "dr-salute",
+   "label": "Saluting at attention",
+   "alt": "A uniformed person stands at attention and salutes",
+   "fb": "rm-attention",
+   "q": [
+    "salute attention soldier",
+    "Nepal Army salute"
+   ],
+   "words": [
+    "salute"
+   ]
+  },
+  {
+   "key": "dr-mark-time",
+   "label": "Mark time",
+   "alt": "A squad marks time, raising and lowering the feet in step on the spot",
+   "fb": "rm-march-quick",
+   "q": [
+    "mark time drill",
+    "marching on the spot parade"
+   ],
+   "words": [
+    "mark time",
+    "march"
+   ]
+  },
+  {
+   "key": "dr-school-march",
+   "label": "A school march past",
+   "alt": "Students march past in step in rows during a school parade",
+   "fb": "rm-kalibahadur",
+   "q": [
+    "school march past",
+    "students march past parade",
+    "Nepal school parade"
+   ],
+   "words": [
+    "march",
+    "school",
+    "student",
+    "parade"
+   ]
+  },
+  {
+   "key": "ad-bungee",
+   "label": "Bungee jumping",
+   "alt": "A person falls headfirst from a high platform, attached by the ankles to an elastic cord",
+   "fb": "il-adv-bungee",
+   "q": [
+    "Bungee jumping Bhote Koshi",
+    "bungee jump"
+   ],
+   "words": [
+    "bungee"
+   ]
+  },
+  {
+   "key": "ad-iceskate",
+   "label": "Ice skating",
+   "alt": "People skate on an ice rink",
+   "fb": "il-adv-iceskate",
+   "q": [
+    "ice skating rink",
+    "figure skating"
+   ],
+   "words": [
+    "skat"
+   ]
+  },
+  {
+   "key": "ad-iceclimb",
+   "label": "Ice climbing",
+   "alt": "A climber with ice axes and crampons climbs a frozen waterfall",
+   "fb": "il-adv-iceclimb",
+   "q": [
+    "ice climbing frozen waterfall",
+    "ice climbing"
+   ],
+   "words": [
+    "ice climb"
+   ]
+  },
+  {
+   "key": "sp-football",
+   "label": "Football",
+   "alt": "Players compete for the ball during a football match",
+   "fb": "il-pe-football",
+   "q": [
+    "football match Nepal",
+    "association football match"
+   ],
+   "words": [
+    "football",
+    "soccer"
+   ]
+  },
+  {
+   "key": "sp-vb-spike",
+   "label": "Volleyball spike",
+   "alt": "A volleyball player jumps high and hits the ball down over the net",
+   "fb": "il-pe-volleyball",
+   "q": [
+    "volleyball spike",
+    "volleyball attack jump"
+   ],
+   "words": [
+    "volleyball",
+    "spike",
+    "attack"
+   ]
+  },
+  {
+   "key": "sp-instep-kick",
+   "label": "Kicking a football",
+   "alt": "A football player strikes the ball with the top of the foot",
+   "fb": "il-pe-football",
+   "q": [
+    "football kick ball",
+    "soccer player kicking ball"
+   ],
+   "words": [
+    "kick"
+   ]
+  },
+  {
+   "key": "ar-woodcut-block",
+   "label": "A carved woodcut block",
+   "alt": "A carved wooden printing block beside the print made from it",
+   "fb": "il-art-woodcut",
+   "q": [
+    "woodcut block carving",
+    "wood block printing block"
+   ],
+   "words": [
+    "woodcut",
+    "woodblock",
+    "block"
+   ]
+  },
+  {
+   "key": "ar-thimi-pots",
+   "label": "Clay pots from Thimi",
+   "alt": "Rows of fired clay pots made by potters in Thimi or Bhaktapur",
+   "fb": "il-art-pots",
+   "q": [
+    "Thimi pottery",
+    "Bhaktapur pottery clay pots"
+   ],
+   "words": [
+    "pot",
+    "clay",
+    "thimi"
+   ]
+  },
+  {
+   "key": "ar-construct",
+   "label": "Card and wire construction",
+   "alt": "A model built from card, paper and wire",
+   "fb": "il-art-construct",
+   "q": [
+    "cardboard model craft",
+    "wire sculpture"
+   ],
+   "words": [
+    "cardboard",
+    "wire",
+    "model"
+   ]
+  },
+  {
+   "key": "mu-singer",
+   "label": "Singing",
+   "alt": "A singer performs a Nepali song into a microphone",
+   "fb": "il-mu-singer",
+   "q": [
+    "Nepali singer performing",
+    "Nepali folk singer"
+   ],
+   "words": [
+    "singer",
+    "sing"
+   ]
+  },
+  {
+   "key": "mu-folk-band",
+   "label": "A Nepali folk group",
+   "alt": "Musicians play madal, sarangi and other folk instruments together",
+   "fb": "il-mu-sarangi",
+   "q": [
+    "Nepali folk music band",
+    "Nepali folk musicians"
+   ],
+   "words": [
+    "folk",
+    "music",
+    "band"
+   ]
+  },
+  {
+   "key": "mu-dhol",
+   "label": "Dhol",
+   "alt": "A large two-headed dhol drum played with sticks",
+   "fb": "il-mu-dhol",
+   "q": [
+    "Dhol drum Nepal",
+    "dhol drum"
+   ],
+   "words": [
+    "dhol"
+   ]
+  },
+  {
+   "key": "mu-panche-baja",
+   "label": "Panche baja",
+   "alt": "A panche baja band of Damai musicians with shehnai, damaha and narsingha",
+   "fb": "rm-met-damaha",
+   "q": [
+    "Panche baja",
+    "Panchai baja Nepal"
+   ],
+   "words": [
+    "panche",
+    "panchai",
+    "baja"
+   ]
+  },
+  {
+   "key": "da-jhyaure",
+   "label": "Jhyaure dance",
+   "alt": "Dancers in traditional Nepali dress perform a folk dance to the madal",
+   "fb": "rm-nepal-dance",
+   "q": [
+    "Jhyaure dance",
+    "Nepali folk dance"
+   ],
+   "words": [
+    "jhyaure",
+    "dance"
+   ]
+  }
+ ]
+}
